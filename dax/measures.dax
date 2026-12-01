@@ -1,0 +1,15 @@
+// KPI measures (table: Sales_Data)
+Total Sales = SUMX ( Sales_Data, Sales_Data[UnitPrice] * Sales_Data[Quantity] )
+
+Total Quantity = SUM ( Sales_Data[Quantity] )
+
+Total Order Count = DISTINCTCOUNT ( Sales_Data[OrderID] )
+
+Avg Sales = AVERAGEX ( Sales_Data, Sales_Data[UnitPrice] * Sales_Data[Quantity] )
+
+Total Sales Rep Count = DISTINCTCOUNT ( Sales_Data[SalesRep] )
+
+// Actual vs plan
+Actual Sales = SUM ( Sales_Monthly[Sales_Actual] )
+
+Sales Plan = SUM ( Monthly_Sales_Plan[Sales Plan] )

@@ -1,0 +1,78 @@
+{
+  "name": "Workshop Dark Pro",
+  "dataColors": ["#1A8CFF", "#00C77F", "#FFA800", "#6E3CBC", "#00A3B4", "#FF7A1A", "#F23B3B", "#1E5BD6"],
+  "background": "#1C1C1C",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#1A8CFF",
+  "good": "#00C77F",
+  "neutral": "#FFA800",
+  "bad": "#F23B3B",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#FFFFFF" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#FFFFFF" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#FFFFFF" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#BDBDBD" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#1E1E1E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2B2B2B" } }, "radius": 14 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#000000" } }, "position": "Outer", "preset": "BottomRight" }],
+        "padding": [{ "top": 10, "bottom": 10, "left": 14, "right": 14 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#FFFFFF" } }, "fontSize": 13, "bold": true, "fontFamily": "Segoe UI Semibold" }],
+        "subTitle": [{ "show": false }],
+        "visualHeader": [{ "background": { "solid": { "color": "#1E1E1E" } }, "foreground": { "solid": { "color": "#9A9A9A" } }, "border": { "solid": { "color": "#1E1E1E" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#BDBDBD" } }, "fontSize": 10, "showAxisTitle": false, "gridlineShow": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#8A8A8A" } }, "fontSize": 9, "showAxisTitle": false, "gridlineColor": { "solid": { "color": "#2A2A2A" } }, "gridlineStyle": "dotted" }],
+        "legend": [{ "labelColor": { "solid": { "color": "#BDBDBD" } }, "position": "Top", "fontSize": 10 }],
+        "labels": [{ "color": { "solid": { "color": "#FFFFFF" } }, "fontSize": 10 }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "labels": [{ "show": true }],
+        "valueAxis": [{ "show": false }],
+        "dataPoint": [{ "showAllDataPoints": true }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "labels": [{ "show": true }],
+        "valueAxis": [{ "show": false }],
+        "dataPoint": [{ "showAllDataPoints": true }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{ "strokeWidth": 3, "showMarker": true }],
+        "legend": [{ "show": true, "position": "Top" }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "labels": [{ "show": true, "labelStyle": "Percent of total" }],
+        "legend": [{ "show": true, "position": "Bottom" }]
+      }
+    },
+    "funnel": {
+      "*": {
+        "labels": [{ "show": true }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#242424" } }, "transparency": 0 }],
+        "dropShadow": [{ "show": false }],
+        "header": [{ "fontColor": { "solid": { "color": "#BDBDBD" } }, "textSize": 10 }],
+        "items": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "background": { "solid": { "color": "#242424" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#141414" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0E0E0E" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
